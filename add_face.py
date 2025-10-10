@@ -4,7 +4,7 @@ import numpy as np
 import os
 video=cv2.VideoCapture(0)
 facedetect=cv2.CascadeClassifier('Data\haarcascade_frontalface_default.xml')
-
+#faces data
 faces_data=[]
 
 i=0
@@ -56,4 +56,5 @@ else :
         faces=pickle.load(f)
     faces=np.append(faces,faces_data,axis=0)
     with open('Data/faces_data.pkl','wb') as f:
+
         pickle.dump(faces,f)
